@@ -3,8 +3,6 @@
 * [Introduction](https://github.com/Real-time-embedded10/Magic-Music-Player/wiki/Introduction)
 * [Hardware](https://github.com/Real-time-embedded10/Magic-Music-Player/wiki/Hardware)
 * [Software](https://github.com/Real-time-embedded10/Magic-Music-Player/wiki/Software)
-  * [Hand Gesture Recognition](https://github.com/Real-time-embedded10/Magic-Music-Player/wiki/Hand-Gesture-Recognition)
-  * [UI Software Design](https://github.com/Real-time-embedded10/Magic-Music-Player/wiki/UI-Software-Design)
 
 ## Hardware
 * [Hardware Design](https://github.com/Real-time-embedded10/Magic-Music-Player/wiki/Hardware-Design)
