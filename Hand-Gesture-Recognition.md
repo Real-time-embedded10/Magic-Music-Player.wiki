@@ -1,6 +1,25 @@
-A real-time sensor-based dynamic hand gesture recognition system in raspberry pi, capable of automatically identifying whether a gesture is inputted and then translating it in the form of text, is developed. <br>
+A real-time sensor-based dynamic hand gesture recognition system in raspberry pi, capable of automatically identifying whether a gesture is inputted and then translating it in the form of text, is introduced. The recognition result will be used as control signal sent to pc to control signal processing. <br>
 [Here is C++ codes](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/Real%20Time%20Recognition%20System) that use Raspberry pi to recognize hand gesture in real time. <br>
 Besides, a [DATABASE](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/DATABASE), including 6 hand gestures, is established. <br>
 Codes used to [machine learning model training](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment) and [model testing](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Testing) are also avaiable in this Repository.<br>
 ![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Image/HandGesture_Result.jpg)<br>
 <br>
+
+The process of gesture recognition can be categorized into four stages, namely `data acquisition`, `pre-processing`, `features extraction` and `classification`. The input data of the system is acquired from accelerometer sensor (MPU6050), and then pre-processed to find the Region of Interest (ROI), where hand gesture is, for further processing. This stage is also called hand gesture segmentation. Features extraction is a stage whereby using some statistical features from time domain to complete the transformation of segmented gesture data into sets of feature vector. Afterwards, for classification, machine learning is used to model the selected features, mapping them to a specific hand gesture.<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment/Flowchart%20of%20Sensor-based%20Real-time%20Hand%20Gesture%20Recognition%20System.jpg)
+
+The work is summarized as follows.<br>
+>* A database containing six gestures (forward, backward, right, left, up and down) was built, of which 30 samples played by 6 people were mapped for each gesture. Therefore, in our database, there are a total of 1,080 samples.<br>
+>* A method that can automatically determine whether a gesture is inputted and segment useful information was developed, and it tries to reduce noise interference as much as possible. Therefore, it can detect the gesture with high acuracy.<br> 
+>* By using several statistical algorithms, 21 key features were extracted to represent each original sample, which reduces the computational complexity and increases classification successful rate.<br>
+>* Using supervised machine learning algorithms, a classifier model was established which can complete classification effectively in a relatively short time.<br>
+
+Here are four code folders, which are [DATABASE](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/DATABASE), [Real Time Recognition System](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/Real%20Time%20Recognition%20System), [Software Used in Database Establishment](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment) and [Software Used in Testing](https://github.com/Real-time-embedded10/Magic-Music-Player/tree/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Testing).<br>
+
+In folder `DATABASE`, original data of these six gestures collected from sensor and pre-processed database used for machine learning model training are available.<br>
+
+In folder `Real Time Recognition System` , four demos and relevant source files about how to use proposed system to recognize gesture in real time are offered. All programs are written in C++ and implemented on the Raspberry Pi. <br>
+
+In folder `Software Used in Database Establishment` , all code used in the process of establishing database, analysing data and training the machine learning model is introduced. All anaysis work was finished on PC, using JetBrains PyCharm and MATLAB. The aim of these files in this folder is to find a practical process methond (for example, what parameters are better for segmentation, which features are useful for classification, etc.) that can be used in the final real-time program. <br>
+
+In folder `Software Used in Testing` , the purpose is to test the successful identification rate of the result of "Software Used in Database Establishment". These work was also implemented on PC, using JetBrains PyCharm.<br>
