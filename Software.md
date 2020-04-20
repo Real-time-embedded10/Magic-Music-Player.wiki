@@ -1,0 +1,2 @@
+Our Software contains two parts: **Hand Gesture Recognition** and **UI Software Design** (Communication and Digital signal Processing).<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Image/Software.jpg)<br>
