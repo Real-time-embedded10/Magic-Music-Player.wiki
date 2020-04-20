@@ -19,3 +19,23 @@ Detect whether I2C device is successfully connected and find the corresponding a
 ```
 sudo i2cdetect -y 1
 ```
+
+Result
+--
+**Forward**<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment/2.%20Pre-processing/Figure/detail_forward.jpg)<br>
+
+**Backward**<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment/2.%20Pre-processing/Figure/detail_backward.jpg)<br>
+
+**Left**<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment/2.%20Pre-processing/Figure/detail_left.jpg)<br>
+
+**Right**<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment/2.%20Pre-processing/Figure/detail_right.jpg)<br>
+
+**Up**<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment/2.%20Pre-processing/Figure/detail_up.jpg)<br>
+
+**Down**<br>
+![](https://github.com/Real-time-embedded10/Magic-Music-Player/blob/master/Software/Hand%20Gesture%20Recognition/Software%20Used%20in%20Database%20Establishment/2.%20Pre-processing/Figure/detail_down.jpg)<br>
